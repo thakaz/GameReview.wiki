@@ -1,1 +1,1 @@
-Welcome to the GameReview wiki!
+ログ確認 journalctl 
